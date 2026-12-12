@@ -20,9 +20,3 @@ python scripts/run_reproduction.py
 ```
 
 The scripts use the frozen analysis inputs and do not query external services. They check the selected KFE candidate and model hash, run the forecasting, mapping, factorial, transmission, GPR, ablation, and sensitivity analyses, and regenerate `results/research_results.xlsx`. The entry point overwrites that result workbook, removes intermediate CSV/JSON/Markdown files from `results/`, and refreshes `package_manifest_sha256.csv`. Run a copy of the package if you wish to preserve the supplied files unchanged. The regenerated workbook groups some tables differently and includes additional bootstrap rows; the corresponding numerical results agree with the supplied workbook.
-
-## Scope
-
-This package reproduces the historical analysis from frozen inputs. It does not repeat source-document collection or external LLM extraction, or rebuild the supplied conditional-moment forecasts from source documents. Full original extraction responses and source archives are retained separately by the authors and are available on request. The evaluation period had been examined in prior project analyses; these results should not be interpreted as an untouched prospective holdout.
-
-Use and redistribution of third-party data remain subject to the respective providers' terms. `package_manifest_sha256.csv` records the relative path, byte count, and SHA-256 of each supplied file except the manifest itself.
